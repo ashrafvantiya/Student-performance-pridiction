@@ -6,4 +6,4 @@ Use Python 3.12 or 3.13:
     pip install -r requirements.txt
     streamlit run app.py
 
-Report with screenshots: Project_Report.pdf
+Report with screenshots: [Project report.pdf](Project%20report.pdf)
